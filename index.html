@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Trust Wallet Connect</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <style>
+      .token-item {
+        padding: 10px;
+        margin: 5px 0;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .token-amount {
+        font-weight: bold;
+      }
+      .token-value {
+        color: #666;
+      }
+      .network-selector {
+        margin: 10px 0;
+      }
+      .spend-btn {
+        background: #ff4444;
+        color: white;
+        border: none;
+        padding: 5px 10px;
+        border-radius: 3px;
+        cursor: pointer;
+      }
+      .spend-btn:disabled {
+        background: #ccc;
+        cursor: not-allowed;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="connectButton">Connect Trust Wallet</button>
+    <div
+      id="networkSelector"
+      class="network-selector"
+      style="display: none"
+    >
+      <label>Network: </label>
+      <select id="networkSelect">
+        <option value="1">Ethereum Mainnet</option>
+        <option value="56">BSC Mainnet</option>
+        <option value="137">Polygon</option>
+        <option value="43114">Avalanche</option>
+      </select>
+    </div>
+    <div id="accountInfo"></div>
+    <div id="tokenList"></div>
+    <button
+      id="spendAllButton"
+      style="display: none; margin-top: 20px"
+    >
+      Spend All Assets (Optimized)
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/@walletconnect/web3-provider@1.7.8/dist/umd/index.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/web3@1.7.4/dist/web3.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
